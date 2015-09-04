@@ -1,0 +1,1 @@
+https://studmin.herokuapp.com
