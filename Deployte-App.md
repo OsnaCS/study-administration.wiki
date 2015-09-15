@@ -1,1 +1,1 @@
-https://studmin.herokuapp.com
+https://plays.herokuapp.com
